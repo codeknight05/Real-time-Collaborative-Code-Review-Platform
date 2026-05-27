@@ -1,0 +1,181 @@
+\documentclass[a4paper,8pt]{article}
+
+\usepackage[a4paper,top=0.30in,bottom=0.30in,left=0.45in,right=0.35in]{geometry}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\urlstyle{same}
+
+\definecolor{accent}{HTML}{0B57D0}
+\definecolor{textgray}{HTML}{444444}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.1pt}
+\linespread{0.88}
+\setlength{\tabcolsep}{3pt}
+\pagenumbering{gobble}
+
+\titleformat{\section}{\normalsize\bfseries\color{accent}}{}{0em}{}[\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{3pt}{1pt}
+
+\setlist[itemize]{leftmargin=1em,itemsep=0pt,topsep=0.2pt,parsep=0pt,partopsep=0pt}
+
+\newcommand{\topicsep}{\vspace{0.8pt}}
+
+\newcommand{\resumeProject}[3]{
+  \noindent\textbf{#1}\hfill\href{#2}{GitHub}\\
+  \textit{\footnotesize Tech Stack: #3}
+}
+
+\begin{document}
+
+\begin{center}
+    {\fontsize{22}{24}\selectfont \textbf{Yash Khandelwal}}\\[2pt]
+    \small\href{mailto:yash.ajay05@gmail.com}{yash.ajay05@gmail.com} \;|\;
+    \href{tel:+919730588865}{+91 9730588865} \;|\;
+    \href{https://github.com/codeknight05}{github.com/codeknight05} \;|\;
+    \href{https://linkedin.com/in/yashkhandelwal005}{linkedin.com/in/yashkhandelwal005}
+\end{center}
+
+\vspace{-1pt}
+
+\section*{Education}
+
+\begin{tabularx}{\textwidth}{@{}Xr@{}}
+\textbf{Vellore Institute of Technology} & \textit{Sep 2022 -- Present} \\
+Integrated M.Tech in Computer Science and Engineering & \\
+\textbf{Father Agnel Multipurpose School / Arya Gurukul College} & \textit{2006 -- 2021} \\
+10th: 82.2\%, 12th: 93.6\% & \\
+\end{tabularx}
+
+\section*{Skills}
+
+\textbf{Languages:} Java, C++, Python, TypeScript, JavaScript, C, SQL, HTML, CSS \\
+\textbf{Communication:} English (Fluent), Technical Documentation, Cross-functional Collaboration \\
+\textbf{Databases:} MySQL, MongoDB, SQLite \\
+\textbf{Testing \& Analysis Tools:} Microsoft Office (Excel, Word, PowerPoint, Outlook), Python (Pandas, Scikit-Learn), Streamlit, Git \\
+\textbf{Frameworks/Tools:} Node.js, Express, React, Next.js, TailwindCSS, Docker, AWS EC2, OAuth 2.0, CI/CD \\
+\textbf{Engineering Focus:} Experimental Validation, Data Interpretation, Root-Cause Analysis, Structured Problem Solving \\
+\textbf{Core CS:} Data Structures \& Algorithms, OOP, OS, DBMS, Computer Networks, System Design \\
+\textbf{Performance:} Multithreading, OpenMP, SIMD, AVX \\
+\textbf{Practices \& Methodologies:} REST API Design, Unit Testing, Debugging, Code Review, Agile/Scrum, Version Control, Performance Optimization
+
+\section*{Projects}
+
+\resumeProject
+{MRI-GAN based Multimodal Deepfake Detection System - [PATENT PUBLISHED]}
+{https://github.com/codeknight05/deepfake}
+{EfficientNet, GANs, 1D CNN, Python}
+
+\begin{itemize}
+\item Built a multimodal deepfake detection pipeline combining CNN, MRI-GAN, and temporal models to capture both spatial and sequence-level cues.
+\item Implemented adversarial training to improve robustness against subtle manipulation artifacts across varied deepfake content.
+\item Designed an ensemble fusion stage for calibrated video-level predictions and more stable model behavior.
+\item Achieved 93\% accuracy and 0.94 ROC-AUC on benchmark datasets.
+\item Optimized inference for CPU-only execution on sampled frames, making the pipeline more practical without dedicated GPU hardware.
+\end{itemize}
+
+\topicsep
+
+\noindent\textbf{AI-Driven Formula 1 Race Strategy Simulator}\hfill
+\href{https://github.com/codeknight05/racepredictor}{GitHub} \;|\;
+\href{https://racepredictor-6sfeab.streamlit.app/}{Live Demo}\\
+\textit{\footnotesize Tech Stack: Python, Reinforcement Learning, Stable-Baselines3, Scikit-Learn, Streamlit}
+
+\begin{itemize}
+\item Built an F1 strategy simulation environment to evaluate pit-stop timing and tire decisions under dynamic race conditions.
+\item Executed repeatable experiment runs and compared Q-Learning/PPO policy behavior to identify anomalies in race decision outcomes.
+\item Integrated a RandomForest lap-time predictor and validated outputs across scenario variations for faster technical evaluation.
+\item Modeled tire degradation, safety cars, weather, and fuel constraints, then prepared clear visual summaries via Streamlit for decision support.
+\end{itemize}
+
+\topicsep
+
+\noindent\textbf{HyperCarSim: Unity-Based Driver Training Simulator}\hfill
+\href{https://github.com/codeknight05/hypercarsim}{GitHub} \;|\;
+\href{https://drive.google.com/file/d/1iK7L_2oNeZM5cGQ_0Ze_8ZD-p-DPy2I7/view?usp=drive_link}{Demo Video}\\
+\textit{\footnotesize Tech Stack: Unity, C\#, Vehicle Physics, Game Development}
+
+\begin{itemize}
+\item Developed a Unity-based hypercar simulator in C\# to create repeatable high-speed testing and driver-training scenarios.
+\item Implemented modular throttle, steering, braking, and traction systems to reproduce test-critical driving behavior.
+\item Performed first-level diagnosis of handling inconsistencies by tuning physics parameters and comparing repeat-run outputs.
+\item Documented setup parameters and scenario outcomes to support structured iteration and troubleshooting.
+\end{itemize}
+
+\topicsep
+
+\noindent\textbf{F1-Inspired Reaction Time Multiplayer Game FullStack Website}\hfill
+\href{https://github.com/codeknight05/reaction-time-mern}{GitHub} \;|\;
+\href{https://reaction-time-mern-ad1y.vercel.app/}{Live Demo}\\
+\textit{\footnotesize Tech Stack: React (Vite), Node.js, Express, MongoDB Atlas, Mongoose, CSS}
+
+\begin{itemize}
+\item Built a full-stack reaction-time platform with solo, local, and room-based modes to measure and compare user responses.
+\item Designed backend synchronization and validation logic, then diagnosed timing edge cases through structured test scenarios.
+\item Implemented persistent logging and leaderboard storage to support trend analysis across sessions.
+\item Produced reliable cloud deployments for stable experimental access and repeatability.
+\end{itemize}
+
+\topicsep
+
+% --- New Project Entry: Real-time Collaborative Code Review Platform ---
+\noindent\textbf{Real-time Collaborative Code Review Platform}\hfill
+\href{https://github.com/codeknight05/code-review-platform}{GitHub}\\
+\textit{\footnotesize Tech Stack: Java 21, Spring Boot, WebSocket, Spring Data JPA (H2/Postgres), Docker, Maven, Vanilla JS (Web UI)}
+
+\begin{itemize}
+\item Architected and implemented a Spring Boot-based real-time code review platform supporting collaborative commenting and live updates via WebSockets.
+\item Designed JPA entities and Spring Data repositories to persist review sessions and threaded comments; included H2 runtime and optional Postgres configuration for production.
+\item Implemented a `TextWebSocketHandler`-based real-time broadcast system to synchronize session state and comments across connected clients.
+\item Added a simple username-based authentication endpoint using HTTP sessions and integrated it into session join flows for user attribution.
+\item Built a lightweight single-page Web UI with session list, file-tree preview, and diff viewer mock to demonstrate collaboration UX; enhanced with login and session controls.
+\item Containerized the application with a `Dockerfile` and provided a `docker-compose.yml` for easy local development and future Postgres integration.
+\item Performed end-to-end smoke tests (login, create session, join, post comment) and validated persistent storage of comments and participants.
+\end{itemize}
+
+\section*{Experience}
+
+\textbf{Freelance Software Developer} \hfill \textit{2023 -- Present}
+
+\vspace{0pt}
+
+\noindent\textbf{BanHammer}\hfill
+\href{https://github.com/codeknight05/banhammer-bot}{GitHub}\\
+\textit{\footnotesize Tech Stack: TypeScript, Node.js, Express, SQLite, Google OAuth 2.0, YouTube Data API v3}
+
+\begin{itemize}
+\item Built and maintained BanHammer for YouTuber \textbf{ProNader}, a live-chat moderation system with continuous operational support.
+\item Engineered rule-based detection for spam, duplicates, phrases, caps, links, and raid patterns, then performed first-level issue diagnosis.
+\item Implemented persistent cross-stream controls and a moderation dashboard, improving response continuity during live operations.
+\end{itemize}
+
+\topicsep
+
+\noindent\textbf{CoolASF}\hfill
+\href{https://github.com/codeknight05/coolasf}{GitHub} \;|\;
+\href{https://coolasf.vercel.app/}{Live Demo}\\
+\textit{\footnotesize Tech Stack: HTML, CSS, JavaScript, SVG, Vercel}
+
+\begin{itemize}
+\item Built and deployed an interactive weather-themed frontend with custom SVG scenes and animated controls.
+\item Implemented rotating weather states, smooth temperature transitions, and Fahrenheit/Celsius toggling.
+\end{itemize}
+
+\section*{Achievements \& Certifications}
+
+\begin{itemize}
+\item LeetCode -- \href{https://leetcode.com/u/3MjPvWcnOy/}{leetcode.com/u/3MjPvWcnOy/} (200+ DSA problems solved).
+\item Patent published on Multi-Method Deepfake Detection using GAN Architecture for real-time spoofed media (\href{https://docs.google.com/document/d/1uI2q9sEt9UNTZoDO2uPDxeKZATUnGzPF/edit?usp=sharing&ouid=107943527813724359690&rtpof=true&sd=true}{Publication Details}).
+\item AWS Solutions Architecture Job Simulation -- \href{https://drive.google.com/file/d/1XKOZAH3sqTQw8CdL77lNZCci60TbbS2E/view}{certificate}.
+\item Microsoft Azure AI Fundamentals (AI-900) -- \href{https://drive.google.com/file/d/1nuB85VCkxJSYPs7TzOV8dGit5rInRhne/view?usp=sharing}{certificate}.
+\end{itemize}
+
+\end{document}
